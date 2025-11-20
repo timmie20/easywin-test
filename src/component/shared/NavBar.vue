@@ -5,7 +5,7 @@ const navItems = [
   'Virtual',
   'Casino',
   'Copy Bets',
-  'Scratch & win',
+  'Scratch & Win',
   'Lotto',
   'Live Scores',
   'Home',
@@ -18,7 +18,7 @@ const navItems = [
     <div class="bg-primary flex h-11 items-center justify-between px-4 shadow-md">
       <img src="/assets/EasyWin-logo.png" class="w-[100px]" />
       <div class="flex items-center gap-4">
-        <div class="h-fit border border-white px-2 text-sm">
+        <div class="h-fit border border-white px-4 py-1 text-xs">
           <span>#126,000</span>
         </div>
         <CircleUserRound />
